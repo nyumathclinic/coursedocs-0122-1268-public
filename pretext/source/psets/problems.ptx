@@ -1437,7 +1437,7 @@ a=(1+a)/2
           <task>
             <statement>
               <p>
-                Show that for <em>all</em> <m>x\neq 1</m> and all
+                Show that for <em>all</em> <m>x\neq -1</m> and all
                 natural numbers <m>N</m> that:
                 <md>
                   \frac{1}{1+x} = \sum_{n=0}^N(-1)^nx^n + \frac{(-1)^{N+1}x^{N+1}}{1+x}
